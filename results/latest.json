@@ -1,12 +1,12 @@
 {
-  "run_started_at": "2026-12-07T18:05:23.740347+00:00",
+  "run_started_at": "2026-12-15T00:07:16.923171+00:00",
   "sites_scanned": 1,
   "total_findings": 4,
   "results": [
     {
       "url": "https://data.gov.gr/",
       "label": "Test site --> https://data.gov.gr/",
-      "scanned_at": "2026-12-07T18:05:25.776327+00:00",
+      "scanned_at": "2026-12-15T00:07:18.822128+00:00",
       "ok": true,
       "text_length": 3989,
       "findings_count": 4,
